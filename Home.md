@@ -20,9 +20,7 @@ Microsites are mini-websites created for specific payment purposes, offering a m
 
 - **Payment Flows**: Learn about the different payment processes for basic payments, invoices, and subscriptions.
 
-- **Microsite Management**: Understand how to create, edit, and manage microsites for different payment types.
-
-- **User and Role Management**: Find details on user registration, role assignments, and access control.
+- **Scheduled Tasks**: Get insights into the scheduled commands and jobs used to automate payments, subscription management, and other background processes.
 
 ## Additional Resources
 - **[Github Repository](https://github.com/MiguelBa1/placetogrow)**: Access the source code and contribute to the project.
