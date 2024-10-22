@@ -1,5 +1,3 @@
-# Scheduled Tasks and Jobs in Placetogrow
-
 Placetogrow uses a variety of scheduled tasks and background jobs to ensure efficient and automated management of payments, subscriptions, and other critical processes. Below, you'll find details about these tasks, how they work, and how they contribute to the overall functioning of the application.
 
 ## Overview
