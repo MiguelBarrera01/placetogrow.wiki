@@ -25,5 +25,5 @@ Microsites are mini-websites created for specific payment purposes, offering a m
 - **User and Role Management**: Find details on user registration, role assignments, and access control.
 
 ## Additional Resources
-**[Github Repository](https://github.com/MiguelBa1/placetogrow)**: Access the source code and contribute to the project.
-**[README](https://github.com/MiguelBa1/placetogrow/blob/master/README.md)**: Find installation and setup instructions.
+- **[Github Repository](https://github.com/MiguelBa1/placetogrow)**: Access the source code and contribute to the project.
+- **[README](https://github.com/MiguelBa1/placetogrow/blob/master/README.md)**: Find installation and setup instructions.
