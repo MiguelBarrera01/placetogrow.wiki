@@ -1,5 +1,3 @@
-# Microsite Creation and Management
-
 In Placetogrow, an administrator with the appropriate permissions can create and manage microsites for different payment types. Microsites are specialized mini-websites designed to facilitate payments for **basic transactions**, **invoices**, or **subscriptions**.
 
 ## 1. Creating a Microsite
