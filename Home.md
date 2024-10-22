@@ -22,6 +22,8 @@ Microsites are mini-websites created for specific payment purposes, offering a m
 
 - **Scheduled Tasks**: Get insights into the scheduled commands and jobs used to automate payments, subscription management, and other background processes.
 
+- **Microsite Management**: Understand how to create, edit, and manage microsites for different payment types.
+
 ## Additional Resources
 - **[Github Repository](https://github.com/MiguelBa1/placetogrow)**: Access the source code and contribute to the project.
 - **[README](https://github.com/MiguelBa1/placetogrow/blob/master/README.md)**: Find installation and setup instructions.
