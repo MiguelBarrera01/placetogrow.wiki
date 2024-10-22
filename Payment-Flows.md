@@ -1,5 +1,3 @@
-# Payment Flows in Placetogrow
-
 Placetogrow supports three types of payment flows: **Basic Payments**, **Invoice Payments**, and **Subscription Payments**. Each flow enables users to complete transactions securely through a third-party payment gateway. Below is a detailed explanation of each payment flow, along with sequence diagrams to clarify the interactions between the user, Placetogrow system, and the payment gateway.
 
 ## General Overview
